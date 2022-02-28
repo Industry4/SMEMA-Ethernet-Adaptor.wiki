@@ -1,0 +1,65 @@
+## Upgrading
+### Preparation
+1. Create a [USB Memory Stick Imager](USB-Memory-Stick-Imager)
+2. Place the `smemahermesadaptor-X-X-X.img.gz` [file found below](Operating-System-Image#smema-hermes-adaptor-operating-system) in the `image` folder of the `Boot` drive of the USB Memory Stick. eg: `boot/image/smemahermesadaptor-X-X-X.img.gz`
+
+### Executing an Upgrade
+1. Make sure the Adaptor is shutdown and powered off.
+2. Unplug all SMEMA and Serial cables.
+3. Insert the USB Memory Stick in a `Blue` USB socket of the Adaptor.
+4. Connect the USB-C Power and Wait for the Adaptor to boot.
+5. See the [Upgrade Notification below](Operating-System-Image#upgrade-notifications).
+6. With the status light `Flashing Green`, press the Adaptor button to start the upgrade to the SD Card.
+7. The status light will turn `Steady Red`.
+8. This can take around **10 minutes** to complete.
+9. Once complete the status light will turn `Steady Green`.
+10. When the green status light goes off disconnect the USB-C power.
+11. Remove the USB Memory Stick.
+12. Reconnect the USB-C power.
+13. The Adaptor will conduct multiple reboots as it installs itself. Leave it for at least 5 minutes to settle.
+
+### Upgrade Notifications
+
+| Notification                   | Meaning                                  | Action                             |
+| ------------------------------ | ---------------------------------------- | ---------------------------------- |
+| Steady Red                     | Power ON                                 | None                               |
+| Steady Red with Fan ON         | Updating                                 | None                               |
+| Slow Red Flash                 | Expanding File System                    | Wait                               |
+| Flash Green Flash              | Upgrade can start                        | Press button once to start upgrade |
+| 1 Beep                         | Unzipping Image                          | Wait                               |
+| 2 Beeps                        | Saving Image to SD Card                  | Wait                               |
+| 3 Beeps                        | Completed, shutting down                 | Wait                               |
+| Fast Red Flash                 | No SD Card is found                      | Press button once to shutdown      |
+| Fast Red and Green Flash       | No `.img.gz` file found in `/boot/image` | Press button once to shutdown      |
+| Steady Green                   | Update Complete. Shutting down           | Wait for light to go out           |
+
+## SMEMA Ethernet Adaptor Operating System
+
+The Latest SMEMA Ethernet Adaptor Operating System is available to download below:
+
+| Download                                                                                                              | Version | Size  | SHA256 File Hash |
+| --------------------------------------------------------------------------------------------------------------------- | ------- | ----- | ----------------------------------------------------------------------------- |
+| [smemaethernetadaptor-1-0-0.img.gz](https://drive.google.com/file/d/1vhN2FrYi2VraYWiTu07glWYqABy7HaUN/view?usp=sharing) | 1.0.0   | 930MB | 135972c9807776c7b4a5585205b87f9014406f2141bf04561a6b578420f354ce |
+
+* Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](USB-Memory-Stick-Imager), that was created above.
+
+## Release Notes
+### What's on the latest image?
+
+| Item                          | Version  |
+| ----------------------------- | -------- |
+| Debian (32 Bit) No Desktop    | Bullseye |
+| MultiPlug ECP                 | 2.2.79   |
+| SMEMAAdaptor.deb              | 1.0.10   |
+| SMEMAHAT.deb                  | 1.0.5    |
+| wiringpi-latest.deb           | 2.52     |
+| adaptorsetup.deb              | 1.0.2    |
+| MultiPlug.Ext.Recipe.File     | 1.0.14   |
+| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |
+| MultiPlug.Ext.RasPi.Config    | 1.0.12   |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   |
+| MultiPlug.Ext.MPLib           | 1.0.5    |
+| MultiPlug.Ext.Nuget           | 1.0.1    |
+| MultiPlug.Ext.SMEMA           | 1.0.9    |
+
+
