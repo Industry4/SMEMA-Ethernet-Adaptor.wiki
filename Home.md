@@ -4,10 +4,15 @@
 
 Setup is similar to the [SMEMA Hermes Adaptor](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki).
 
-### Videos
+## Videos
 
 * [Unboxing and Setup of the SMEMA Ethernet Adaptor](https://www.youtube.com/watch?v=jJ-t3Ws9n5U)
 * [The Rest API provided by the MultiPlug.Ext.SMEMA MultiPlug Extension](https://www.youtube.com/watch?v=JvEdnMy_trQ)
 * [SMEMA Ethernet Adaptor Software Upgrades](https://www.youtube.com/watch?v=fXNtAv3R1t8)
 * [Spoken IP Address](https://www.youtube.com/watch?v=1KoimUncILk)
 * [WiFi Access Point Proxy Upgrades](https://www.youtube.com/watch?v=NSw_Hc2oFIA)
+
+## Recipes
+Recipes are the configurations for the individual MultiPlug Extensions which builds up the software solution of the Adaptor. They can be downloaded from a MultiPlug instance to keep as a backup or a golden recipe for other installations. Recipes can then be sideloaded (restored) using the same process. The Extension Multiplug.Ext.Recipe.File provides this functionality. Quick start Recipes are available to download below.
+
+* [Quick start Recipes](MultiPlug-Recipes)
