@@ -1,3 +1,5 @@
+Product details can be found at [Smema-Ethernet-Adaptor.info](https://www.smema-ethernet-adaptor.info/)
+
 ## SMEMA Ethernet Adaptor
 * Clive - SMT Single Lane
 * Colin - SMT Dual Single Lane
