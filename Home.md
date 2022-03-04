@@ -7,6 +7,7 @@ Product details can be found at [Smema-Ethernet-Adaptor.info](https://www.smema-
 Setup is similar to the [SMEMA Hermes Adaptor](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki).
 
 ## Videos
+**[SMEMA Ethernet Adaptor YouTube Channel](https://www.youtube.com/channel/UCIWKAaRrlIy089eyUQyJvlQ)**
 
 * [Unboxing and Setup of the SMEMA Ethernet Adaptor](https://www.youtube.com/watch?v=jJ-t3Ws9n5U)
 * [The Rest API provided by the MultiPlug.Ext.SMEMA MultiPlug Extension](https://www.youtube.com/watch?v=JvEdnMy_trQ)
