@@ -4,3 +4,5 @@ Recipes are the configuration of the Extensions, they can be installed as a coll
 * [MultiPlug.Ext.SMEMA.json](https://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.SMEMA.json)
 * [MultiPlug.Ext.RasPi.GPIO.json](https://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.RasPi.GPIO.json)
 * [MultiPlug.Ext.Network.HTTP.json](https://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.Network.HTTP.json)
+
+_Right click and use Save link as_
