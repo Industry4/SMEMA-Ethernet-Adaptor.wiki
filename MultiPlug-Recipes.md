@@ -1,0 +1,6 @@
+Recipes are the configuration of the Extensions, they can be installed as a collection (Recipe) or on their own. You can sideload and download them at any time to save or restore a configuration (Recipe).
+
+## Clive
+* [MultiPlug.Ext.SMEMA.json](https://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.SMEMA.json)
+* [MultiPlug.Ext.RasPi.GPIO.json](hhttps://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.RasPi.GPIO.json)
+* [MultiPlug.Ext.Network.HTTP.json](https://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.Network.HTTP.json
