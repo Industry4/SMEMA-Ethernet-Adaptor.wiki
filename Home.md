@@ -15,7 +15,7 @@ Setup is similar to the [SMEMA Hermes Adaptor](https://github.com/Industry4/SMEM
 * [WiFi Access Point Proxy Upgrades](https://www.youtube.com/watch?v=NSw_Hc2oFIA)
 
 ## Default MultiPlug Extensions
-The software extensions that are installed by default are available to view from [the release notes section](Operating-System-Image#release-notes) of the Operating systems image.
+The software extensions that are installed by default are available to view from [the release notes section](Operating-System-Image#release-notes) of the Operating System image.
 
 ## Recipes
 Recipes are the configurations for the individual MultiPlug Extensions which builds up the software solution of the Adaptor. They can be downloaded from a MultiPlug instance to keep as a backup or a golden recipe for other installations. Recipes can then be sideloaded (restored) using the same process. The Extension Multiplug.Ext.Recipe.File provides this functionality. Quick start Recipes are available to download below.
