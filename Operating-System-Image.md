@@ -37,9 +37,9 @@
 
 The Latest SMEMA Ethernet Adaptor Operating System is available to download below:
 
-| Download                                                                                                              | Version | Size  | SHA256 File Hash |
-| --------------------------------------------------------------------------------------------------------------------- | ------- | ----- | ----------------------------------------------------------------------------- |
-| [smemaethernetadaptor-1-0-0.img.gz](https://drive.google.com/file/d/1vhN2FrYi2VraYWiTu07glWYqABy7HaUN/view?usp=sharing) | 1.0.0   | 930MB | 135972c9807776c7b4a5585205b87f9014406f2141bf04561a6b578420f354ce |
+| Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
+| --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
+| [smemaethernetadaptor-1-0-1.img.gz](https://drive.google.com/file/d/1Ks7d_GGaMgRjm8VRe8GqQGzZt4YhIJ6Z/view?usp=sharing) | 1.0.1   | 17/03/22 | 929MB | a05d7692b7592ef485449a2fdb089b0dcb7cba6285d083c1d8318803f53544dc |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](USB-Memory-Stick-Imager), that was created above.
 
@@ -60,7 +60,9 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 | MultiPlug.Ext.RasPi.GPIO      | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/)      |
 | MultiPlug.Ext.MPLib           | [1.0.5](https://www.nuget.org/packages/MultiPlug.Ext.MPLib/)            |
 | MultiPlug.Ext.Nuget           | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/)            |
-| MultiPlug.Ext.SMEMA           | [1.0.9](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/)            |
-| MultiPlug.Ext.Network.HTTP    | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)     |
+| MultiPlug.Ext.SMEMA           | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/)            |
+| MultiPlug.Ext.Network.HTTP    | [1.0.2](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)     |
+| MultiPlug.Ext.Network.Ports   | [1.0.10](https://www.nuget.org/packages/MultiPlug.Ext.Ports/)           |
+| MultiPlug.Ext.HostAPd.Config  | [1.0.0](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/)  |
 
 
