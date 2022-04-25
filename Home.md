@@ -27,3 +27,4 @@ Recipes are the configurations for the individual MultiPlug Extensions which bui
 
 * The documentation for the REST API can be found at [github.com/Industry4/MultiPlug.Ext.SMEMA/wiki/REST-API](https://github.com/Industry4/MultiPlug.Ext.SMEMA/wiki/REST-API)
 * A REST API [Video Tutorial](https://www.youtube.com/watch?v=JvEdnMy_trQ) can be found on YouTube.
+* [I/O Pin Out of the internal board](IO-Pin-Out)
