@@ -52,11 +52,11 @@ You can also download here and sideload the following Extensions
 
 | Extension Nuget                |                                          |
 | ------------------------------ | ---------------------------------------- |
-| [MultiPlug.Ext.SMEMA](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SMEMA/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SMEMA/) |
-| [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/) |
-| [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config/) |
-| [MultiPlug.Ext.SerialPort](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) |
-| [MultiPlug.Ext.Network.HTTP](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.HTTP/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.HTTP/) |
+| [MultiPlug.Ext.SMEMA](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SMEMA/) |
+| [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/) |
+| [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config/) |
+| [MultiPlug.Ext.SerialPort](https://www.nuget.org/packages/MultiPlug.Ext.SerialPort/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) |
+| [MultiPlug.Ext.Network.HTTP](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.HTTP/) |
 
 ### Productivity Apps
 MultiPlug Network discovery Apps:
