@@ -42,3 +42,31 @@ Recipes are the configurations for the individual MultiPlug Extensions which bui
 * The documentation for the REST API can be found at [github.com/Industry4/MultiPlug.Ext.SMEMA/wiki/REST-API](https://github.com/Industry4/MultiPlug.Ext.SMEMA/wiki/REST-API)
 * A REST API [Video Tutorial](https://www.youtube.com/watch?v=JvEdnMy_trQ) can be found on YouTube.
 * [I/O Pin Out of the internal board](IO-Pin-Out)
+
+## Downloads
+### Operating System
+* [SMEMA Ethernet Adaptor Operating System Image](Operating-System-Image)
+
+### Extensions
+You can also download here and sideload the following Extensions
+
+| Extension Nuget                |                                          |
+| ------------------------------ | ---------------------------------------- |
+| [MultiPlug.Ext.SMEMA](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SMEMA/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SMEMA/) |
+| [MultiPlug.Ext.RasPi.GPIO](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.GPIO/) |
+| [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config/) |
+| [MultiPlug.Ext.SerialPort](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) |
+| [MultiPlug.Ext.Network.HTTP](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.HTTP/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.HTTP/) |
+
+### Productivity Apps
+MultiPlug Network discovery Apps:
+
+* [For Microsoft Windows](https://windows.multiplug.app/)
+* [For Android](https://play.google.com/store/apps/details?id=uk.britishsystems.multiplug)
+
+### MultiPlug Edge Computing Platform (ECP)
+
+If you want to create your own image, or install MultiPlug on a different computer:
+
+* [For Microsoft Windows](https://github.com/British-Systems/MultiPlug/releases/latest/download/MultiPlug-2.2-install.exe)
+* [For Linux](https://apt.multiplug.app/)
