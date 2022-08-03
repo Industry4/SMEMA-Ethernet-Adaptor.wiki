@@ -15,6 +15,20 @@ Setup is similar to the [SMEMA Hermes Adaptor](https://github.com/Industry4/SMEM
 * [Spoken IP Address](https://www.youtube.com/watch?v=1KoimUncILk)
 * [WiFi Access Point Proxy Upgrades](https://www.youtube.com/watch?v=NSw_Hc2oFIA)
 
+## MultiPlug.Ext.SMEMA Software Extension
+The Adaptor's main MultiPlug extension is MultiPlug.Ext.SMEMA and it has it's own Support pages:
+### Setup & Tutorials
+* [MultiPlug.Ext.SMEMA Wiki](https://github.com/Industry4/MultiPlug.Ext.SMEMA/wiki)
+### Software Bugs & Roadmap Enhancements
+* [MultiPlug.Ext.SMEMA Issues](https://github.com/Industry4/MultiPlug.Ext.SMEMA/issues)
+
+## MultiPlug Edge Computing Platform
+The Adaptor's platform software is [MultiPlug](https://www.multiplug.app/) and it has it's own Support pages:
+### Setup & Tutorials
+* [MultiPlug Wiki](https://github.com/British-Systems/MultiPlug/wiki)
+### Software Bugs & Roadmap Enhancements
+* [MultiPlug Issues](https://github.com/British-Systems/MultiPlug/issues)
+
 ## Default MultiPlug Extensions
 The software extensions that are installed by default are available to view from [the release notes section](Operating-System-Image#release-notes) of the Operating System image.
 
