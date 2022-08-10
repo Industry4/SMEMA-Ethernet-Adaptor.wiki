@@ -6,6 +6,11 @@ Product details can be found at [Smema-Ethernet-Adaptor.info](https://www.smema-
 
 Setup is similar to the [SMEMA Hermes Adaptor](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki).
 
+## Newsletter and Software Update Notifications
+We will issue notifications of software updates via email newsletter. The original purchaser of the Adaptor will have already been added to our email list for these newsletters, however it's recommended to add yourself if you are other members of the manufacturing team.  
+
+* [Sign up here](http://eepurl.com/h8unBj)
+
 ## Videos
 **[SMEMA Ethernet Adaptor YouTube Channel](https://www.youtube.com/channel/UCIWKAaRrlIy089eyUQyJvlQ)**
 
