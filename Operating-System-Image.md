@@ -46,8 +46,8 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 ## Release Notes
 ### What's on the latest image?
 
-| Item                          | Version                                                                 |
-| ----------------------------- | ----------------------------------------------------------------------- |
+| Version                       | 1.0.1                                                                   | 1.0.2 |
+| ----------------------------- | ----------------------------------------------------------------------- |-------|
 | Debian (32 Bit) No Desktop    | Bullseye                                                                |
 | MultiPlug ECP                 | [2.2.79](https://www.nuget.org/packages/MultiPlug.Core/)                |
 | SMEMAAdaptor.deb              | 1.0.10                                                                  |
