@@ -46,23 +46,23 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 ## Release Notes
 ### What's on the latest image?
 
-| Version                       | 1.0.1                                                                   | 1.0.2 |
-| ----------------------------- | ----------------------------------------------------------------------- |-------|
-| Debian (32 Bit) No Desktop    | Bullseye                                                                |
-| MultiPlug ECP                 | [2.2.79](https://www.nuget.org/packages/MultiPlug.Core/)                |
-| SMEMAAdaptor.deb              | 1.0.10                                                                  |
-| SMEMAHAT.deb                  | 1.0.5                                                                   |
-| wiringpi-latest.deb           | 2.52                                                                    |
-| adaptorsetup.deb              | 1.0.2                                                                   |
-| MultiPlug.Ext.Recipe.File     | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.Recipe.File/)     |
-| MultiPlug.Ext.Thm.Default2016 | [1.0.27](https://www.nuget.org/packages/MultiPlug.Ext.Thm.Default2016/) |
-| MultiPlug.Ext.RasPi.Config    | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.Config/)    |
-| MultiPlug.Ext.RasPi.GPIO      | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/)      |
-| MultiPlug.Ext.MPLib           | [1.0.5](https://www.nuget.org/packages/MultiPlug.Ext.MPLib/)            |
-| MultiPlug.Ext.Nuget           | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/)            |
-| MultiPlug.Ext.SMEMA           | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/)            |
-| MultiPlug.Ext.Network.HTTP    | [1.0.2](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)     |
-| MultiPlug.Ext.Network.Ports   | [1.0.10](https://www.nuget.org/packages/MultiPlug.Ext.Ports/)           |
-| MultiPlug.Ext.HostAPd.Config  | [1.0.0](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/)  |
+| Version                       | 1.0.1                                                                   | 1.0.2      |
+| ----------------------------- | ----------------------------------------------------------------------- |------------|
+| Debian (32 Bit) No Desktop    | Bullseye                                                                | 2022-04-04 |
+| MultiPlug ECP                 | [2.2.79](https://www.nuget.org/packages/MultiPlug.Core/)                | 2.2.80     |
+| SMEMAAdaptor.deb              | 1.0.10                                                                  |            |
+| SMEMAHAT.deb                  | 1.0.5                                                                   |            |
+| wiringpi-latest.deb           | 2.52                                                                    |            |
+| adaptorsetup.deb              | 1.0.2                                                                   |            |
+| MultiPlug.Ext.Recipe.File     | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.Recipe.File/)     |            |
+| MultiPlug.Ext.Thm.Default2016 | [1.0.27](https://www.nuget.org/packages/MultiPlug.Ext.Thm.Default2016/) |            |
+| MultiPlug.Ext.RasPi.Config    | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.Config/)    |            |
+| MultiPlug.Ext.RasPi.GPIO      | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/)      |            |
+| MultiPlug.Ext.MPLib           | [1.0.5](https://www.nuget.org/packages/MultiPlug.Ext.MPLib/)            |            |
+| MultiPlug.Ext.Nuget           | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/)            |            |
+| MultiPlug.Ext.SMEMA           | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/)           | 1.0.13     |
+| MultiPlug.Ext.Network.HTTP    | [1.0.2](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)     |            |
+| MultiPlug.Ext.Network.Ports   | [1.0.10](https://www.nuget.org/packages/MultiPlug.Ext.Ports/)           |            |
+| MultiPlug.Ext.HostAPd.Config  | [1.0.0](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/)   |            |
 
 
