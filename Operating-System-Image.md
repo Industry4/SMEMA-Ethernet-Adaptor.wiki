@@ -62,7 +62,8 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 | MultiPlug.Ext.Nuget           | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/)            |            |
 | MultiPlug.Ext.SMEMA           | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/)           | 1.0.13     |
 | MultiPlug.Ext.Network.HTTP    | [1.0.2](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)     |            |
-| MultiPlug.Ext.Network.Ports   | [1.0.10](https://www.nuget.org/packages/MultiPlug.Ext.Ports/)           |            |
+| MultiPlug.Ext.Network.Ports   | [1.0.10](https://www.nuget.org/packages/MultiPlug.Ext.Ports/)           | Removed    |
+| MultiPlug.Ext.SerialPort      |                                                                         | 1.0.1      |
 | MultiPlug.Ext.HostAPd.Config  | [1.0.0](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/)   |            |
 
 
