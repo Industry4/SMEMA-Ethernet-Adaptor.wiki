@@ -57,11 +57,11 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 | MultiPlug.Ext.Recipe.File     | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.Recipe.File/)     |            |
 | MultiPlug.Ext.Thm.Default2016 | [1.0.27](https://www.nuget.org/packages/MultiPlug.Ext.Thm.Default2016/) |            |
 | MultiPlug.Ext.RasPi.Config    | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.Config/)    |            |
-| MultiPlug.Ext.RasPi.GPIO      | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/)      |            |
-| MultiPlug.Ext.MPLib           | [1.0.5](https://www.nuget.org/packages/MultiPlug.Ext.MPLib/)            |            |
-| MultiPlug.Ext.Nuget           | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/)            |            |
+| MultiPlug.Ext.RasPi.GPIO      | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/)      | 1.0.15     |
+| MultiPlug.Ext.MPLib           | [1.0.5](https://www.nuget.org/packages/MultiPlug.Ext.MPLib/)            | 1.0.8      |
+| MultiPlug.Ext.Nuget           | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/)            | 1.0.4      |
 | MultiPlug.Ext.SMEMA           | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/)           | 1.0.13     |
-| MultiPlug.Ext.Network.HTTP    | [1.0.2](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)     |            |
+| MultiPlug.Ext.Network.HTTP    | [1.0.2](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)     | 1.0.3      |
 | MultiPlug.Ext.Network.Ports   | [1.0.10](https://www.nuget.org/packages/MultiPlug.Ext.Ports/)           | Removed    |
 | MultiPlug.Ext.SerialPort      |                                                                         | 1.0.1      |
 | MultiPlug.Ext.HostAPd.Config  | [1.0.0](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/)   |            |
