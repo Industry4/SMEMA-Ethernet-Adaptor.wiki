@@ -39,17 +39,18 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 
 | Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
-| [smemaethernetadaptor-1-0-1.img.gz](https://drive.google.com/file/d/1Ks7d_GGaMgRjm8VRe8GqQGzZt4YhIJ6Z/view?usp=sharing) | 1.0.1   | 17/03/22 | 929MB | a05d7692b7592ef485449a2fdb089b0dcb7cba6285d083c1d8318803f53544dc |
+| [smemaethernetadaptor-1-0-2.img.gz](https://drive.google.com/file/d/1B5KpTc6j7LBYkOIFxFykv1BRRmL6oZ__/view?usp=sharing) | 1.0.2   | 19/08/22 | 1.04GB | 1d4efda7c06ff758c4cdcb5101cfcf5f1f97ab5544e54059d35daa04abeebe99 |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](USB-Memory-Stick-Imager), that was created above.
 
 ## Release Notes
 ### What's on the latest image?
 
-| Version                       | 1.0.1                                                                   | 1.0.2      |
+| Version                       | [1.0.1](https://drive.google.com/file/d/1Ks7d_GGaMgRjm8VRe8GqQGzZt4YhIJ6Z/view?usp=sharing)                                                                   | [1.0.2](https://drive.google.com/file/d/1B5KpTc6j7LBYkOIFxFykv1BRRmL6oZ__/view?usp=sharing)      |
 | ----------------------------- | ----------------------------------------------------------------------- |------------|
+| Date                          | 17/03/22                                                                | 19/08/22   |
 | Debian (32 Bit) No Desktop    | Bullseye                                                                | 2022-04-04 |
-| MultiPlug ECP                 | [2.2.79](https://www.nuget.org/packages/MultiPlug.Core/)                | 2.2.80     |
+| MultiPlug ECP                 | 2.2.79                                                                  | [2.2.80](https://www.nuget.org/packages/MultiPlug.Core/)     |
 | SMEMAAdaptor.deb              | 1.0.10                                                                  |            |
 | SMEMAHAT.deb                  | 1.0.5                                                                   |            |
 | wiringpi-latest.deb           | 2.52                                                                    |            |
@@ -57,13 +58,13 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 | MultiPlug.Ext.Recipe.File     | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.Recipe.File/)     |            |
 | MultiPlug.Ext.Thm.Default2016 | [1.0.27](https://www.nuget.org/packages/MultiPlug.Ext.Thm.Default2016/) |            |
 | MultiPlug.Ext.RasPi.Config    | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.Config/)    |            |
-| MultiPlug.Ext.RasPi.GPIO      | [1.0.14](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/)      | 1.0.15     |
-| MultiPlug.Ext.MPLib           | [1.0.5](https://www.nuget.org/packages/MultiPlug.Ext.MPLib/)            | 1.0.8      |
-| MultiPlug.Ext.Nuget           | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/)            | 1.0.4      |
-| MultiPlug.Ext.SMEMA           | [1.0.12](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/)           | 1.0.13     |
-| MultiPlug.Ext.Network.HTTP    | [1.0.2](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)     | 1.0.3      |
-| MultiPlug.Ext.Network.Ports   | [1.0.10](https://www.nuget.org/packages/MultiPlug.Ext.Ports/)           | Removed    |
-| MultiPlug.Ext.SerialPort      |                                                                         | 1.0.1      |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14                                                                  | [1.0.15](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.GPIO/)     |
+| MultiPlug.Ext.MPLib           | 1.0.5                                                                   | [1.0.8](https://www.nuget.org/packages/MultiPlug.Ext.MPLib/)      |
+| MultiPlug.Ext.Nuget           | 1.0.1                                                                   | [1.0.4](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/)      |
+| MultiPlug.Ext.SMEMA           | 1.0.12                                                                  | [1.0.13](https://www.nuget.org/packages/MultiPlug.Ext.SMEMA/)      |
+| MultiPlug.Ext.Network.HTTP    | 1.0.2                                                                   | [1.0.3](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/)      |
+| MultiPlug.Ext.Network.Ports   | 1.0.10                                                                  | Removed    |
+| MultiPlug.Ext.SerialPort      |                                                                         | [1.0.1](https://www.nuget.org/packages/MultiPlug.Ext.SerialPort/)                 |
 | MultiPlug.Ext.HostAPd.Config  | [1.0.0](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/)   |            |
 
 
