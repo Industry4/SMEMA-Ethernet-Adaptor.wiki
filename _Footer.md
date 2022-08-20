@@ -1,0 +1,1 @@
+_[SMEMA Ethernet Adaptor Microsite](https://www.smema-ethernet-adaptor.info/)_ _[4IR.UK British Systems](https://www.4ir.uk/)_
