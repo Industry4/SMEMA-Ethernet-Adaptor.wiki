@@ -2,7 +2,7 @@ Product details can be found at [Smema-Ethernet-Adaptor.info](https://www.smema-
 
 ## SMEMA Ethernet Adaptor
 * Clive - SMT Single Lane
-* Colin - SMT Dual Single Lane
+* Colin - SMT Dual Lane
 
 Setup is similar to the [SMEMA Hermes Adaptor](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki).
 
