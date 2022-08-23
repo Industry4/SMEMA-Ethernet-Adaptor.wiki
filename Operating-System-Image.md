@@ -51,7 +51,7 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 | Date                          | 17/03/22                                                                | 19/08/22   |
 | Debian (32 Bit) No Desktop    | Bullseye                                                                | 2022-04-04 |
 | MultiPlug ECP                 | 2.2.79                                                                  | [2.2.80](https://www.nuget.org/packages/MultiPlug.Core/)     |
-| SMEMAAdaptor.deb              | 1.0.10                                                                  |            |
+| SMEMAAdaptor.deb              | 1.0.10                                                                  | 1.0.11     |
 | SMEMAHAT.deb                  | 1.0.5                                                                   |            |
 | wiringpi-latest.deb           | 2.52                                                                    |            |
 | adaptorsetup.deb              | 1.0.2                                                                   |            |
