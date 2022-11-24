@@ -1,5 +1,7 @@
 Product details can be found at [Smema-Ethernet-Adaptor.info](https://www.smema-ethernet-adaptor.info/)
 
+The software that runs on this Adaptor has [it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.SMEMA/wiki).
+
 ## SMEMA Ethernet Adaptor
 * Clive - SMT Single Lane
 * George - SMT Dual Lane
