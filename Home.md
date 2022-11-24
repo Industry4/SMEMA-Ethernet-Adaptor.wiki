@@ -21,6 +21,9 @@ We will issue notifications of software updates via email newsletter. The origin
 * [Spoken IP Address](https://www.youtube.com/watch?v=1KoimUncILk)
 * [WiFi Access Point Proxy Upgrades](https://www.youtube.com/watch?v=NSw_Hc2oFIA)
 
+## SMEMA Connections
+* [SMEMA RJ12 Dongle Wiring Pin Out](SMEMA-RJ12-Dongle-Wiring-Pin-Out)
+
 ## MultiPlug.Ext.SMEMA Software Extension
 The Adaptor's main MultiPlug extension is MultiPlug.Ext.SMEMA and it has it's own Support pages:
 ### Setup & Tutorials
