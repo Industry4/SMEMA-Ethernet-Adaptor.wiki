@@ -24,6 +24,11 @@ We will issue notifications of software updates via email newsletter. The origin
 ## SMEMA Connections
 * [SMEMA RJ12 Dongle Wiring Pin Out](SMEMA-RJ12-Dongle-Wiring-Pin-Out)
 
+## Power Supply
+* USB-C 5V 3A
+* [Mains Input](https://www.4ir.uk/products/smema-adaptor-family-usb-c-power-supply/)
+* [PoE Power Supply](https://www.4ir.uk/products/smema-adaptor-family-poe-power-supply/) - Requires a PoE (Power over Ethernet) Switch
+
 ## MultiPlug.Ext.SMEMA Software Extension
 The Adaptor's main MultiPlug extension is MultiPlug.Ext.SMEMA and it has it's own Support pages:
 ### Setup & Tutorials
