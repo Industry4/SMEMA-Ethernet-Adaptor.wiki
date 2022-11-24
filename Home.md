@@ -13,7 +13,7 @@ We will issue notifications of software updates via email newsletter. The origin
 * [Newsletter: 23 August 2022](https://mailchi.mp/31f944facf3f/smema-ethernet-adaptor-software-updates-multiplugextsmema-1013)
 
 ## Quick Start
-A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=jJ-t3Ws9n5U) is available to watch and we encourage you to subscribe [to the channel](https://www.youtube.com/channel/@smema-ethernet-adaptor) to receive notifications of the latest updates.
+A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=jJ-t3Ws9n5U) is available to watch and we encourage you to subscribe [to the channel](https://www.youtube.com/@smema-ethernet-adaptor) to receive notifications of the latest updates.
 
 The video details:
 1. **Connect the Adaptor to your Network**
