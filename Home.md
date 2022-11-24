@@ -12,6 +12,16 @@ We will issue notifications of software updates via email newsletter. The origin
 * [Sign up Here](http://eepurl.com/h8unBj)
 * [Newsletter: 23 August 2022](https://mailchi.mp/31f944facf3f/smema-ethernet-adaptor-software-updates-multiplugextsmema-1013)
 
+## Quick Start
+A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=jJ-t3Ws9n5U) is available to watch and we encourage you to subscribe [to the channel](https://www.youtube.com/channel/@smema-ethernet-adaptor) to receive notifications of the latest updates.
+
+The video details:
+1. Connect the Adaptor to your Network
+2. Navigate to http://192.168.1.86 using a web browser
+3. **Install and use the Windows Discovery App** - https://windows.multiplug.app/
+4. **Set a Super User Username and Password for MultiPlug** - Don't use sensitive passwords
+5. Use the REST API to control the Interlock
+
 ## Videos
 **[SMEMA Ethernet Adaptor YouTube Channel](https://www.youtube.com/@smema-ethernet-adaptor)**
 
