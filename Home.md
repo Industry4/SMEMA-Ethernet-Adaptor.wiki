@@ -13,7 +13,7 @@ We will issue notifications of software updates via email newsletter. The origin
 * [Newsletter: 23 August 2022](https://mailchi.mp/31f944facf3f/smema-ethernet-adaptor-software-updates-multiplugextsmema-1013)
 
 ## Videos
-**[SMEMA Ethernet Adaptor YouTube Channel](https://www.youtube.com/channel/UCIWKAaRrlIy089eyUQyJvlQ)**
+**[SMEMA Ethernet Adaptor YouTube Channel](https://www.youtube.com/@smema-ethernet-adaptor)**
 
 * [Unboxing and Setup of the SMEMA Ethernet Adaptor](https://www.youtube.com/watch?v=jJ-t3Ws9n5U)
 * [The Rest API provided by the MultiPlug.Ext.SMEMA MultiPlug Extension](https://www.youtube.com/watch?v=JvEdnMy_trQ)
