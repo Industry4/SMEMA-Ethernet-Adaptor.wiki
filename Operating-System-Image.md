@@ -46,7 +46,7 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 ## Release Notes
 ### What's on the latest image?
 
-| Version                       | [1.0.1](https://drive.google.com/file/d/1Ks7d_GGaMgRjm8VRe8GqQGzZt4YhIJ6Z/view?usp=sharing)                                                                   | [1.0.2](https://drive.google.com/file/d/1B5KpTc6j7LBYkOIFxFykv1BRRmL6oZ__/view?usp=sharing)      |
+| Version                       | [1.0.1](https://drive.google.com/file/d/1Ks7d_GGaMgRjm8VRe8GqQGzZt4YhIJ6Z/view?usp=sharing)                                                                   | [1.0.2](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.2/smemaethernetadaptor-1-0-2.img.gz)      |
 | ----------------------------- | ----------------------------------------------------------------------- |------------|
 | Date                          | 17/03/22                                                                | 19/08/22   |
 | Debian (32 Bit) No Desktop    | Bullseye                                                                | 2022-04-04 |
