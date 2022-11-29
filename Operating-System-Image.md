@@ -1,6 +1,6 @@
 ## Upgrading
 ### Preparation
-1. Create a [USB Memory Stick Imager](USB-Memory-Stick-Imager)
+1. Create a [USB Memory Stick Imager](https://github.com/Industry4/SMEMA-Adaptor-Imager/wiki)
 2. Place the `smemaethernetadaptor-X-X-X.img.gz` [file found below](Operating-System-Image#smema-hermes-adaptor-operating-system) in the `image` folder of the `Boot` drive of the USB Memory Stick. eg: `boot/image/smemaethernetadaptor-X-X-X.img.gz`
 
 ### Executing an Upgrade
