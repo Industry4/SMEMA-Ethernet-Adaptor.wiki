@@ -16,6 +16,7 @@ Setup is similar to the [SMEMA Hermes Adaptor](https://github.com/Industry4/SMEM
 We will issue notifications of software updates via email newsletter. The original purchaser of the Adaptor will have already been added to our email list for these newsletters, however it's recommended to add yourself if you are other members of the manufacturing team.  
 
 * [Sign up Here](http://eepurl.com/h8unBj)
+* [Newsletter: 1 December 2022](https://mailchi.mp/2b5d055792dd/multiplug-2-2-81)
 * [Newsletter: 23 August 2022](https://mailchi.mp/31f944facf3f/smema-ethernet-adaptor-software-updates-multiplugextsmema-1013)
 
 ## Quick Start
