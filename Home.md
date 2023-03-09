@@ -24,7 +24,7 @@ A [Quick Start tutorial YouTube video](https://www.youtube.com/watch?v=jJ-t3Ws9n
 
 The video details:
 1. **Connect the Adaptor to your Network**
-2. **Navigate to http://192.168.1.86 using a web browser**
+2. **Navigate to http://192.168.1.86 using a web browser** [See tutorial](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-DCHP-IP-Address) of how to set the IP Address via DCHP  
 3. **Install and use the Windows Discovery App** - https://windows.multiplug.app/
 4. **Set a Super User Username and Password for MultiPlug** - Don't use sensitive passwords
 5. **Use the REST API to control the Interlock**
