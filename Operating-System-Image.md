@@ -39,7 +39,7 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 
 | Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
-| [smemaethernetadaptor-1-0-3.img.gz](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.3/smemaethernetadaptor-1-0-3.img.gz) | 1.0.3   | 30/11/22 | 1.13GB | f2a29b9347e49c9b637be8f62fcc38a787b47ea9fc8b09e284d95942c0c70df1 |
+| [smemaethernetadaptor-1-0-4.img.gz](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.4/smemaethernetadaptor-1-0-4.img.gz) | 1.0.4   | 12/07/23 | 1.11GB | 915bc8a27f873fb261f704d8c1f863dacb1d8a079b0f59fae250dc859eb67aeb |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](https://github.com/Industry4/SMEMA-Adaptor-Imager/wiki), that was created above.
 
