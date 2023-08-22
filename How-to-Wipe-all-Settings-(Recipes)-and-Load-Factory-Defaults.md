@@ -1,5 +1,5 @@
 1. Navigate to `/extensions/multiplug.ext.recipe.file/` on the Adaptor
-2. Untick all **Save** check boxes
+2. Untick **All** **Save** check boxes
 
 ![wiperecipes](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/assets/14904422/d913d9ef-c967-42f0-805b-dbda83babd9f)
 
