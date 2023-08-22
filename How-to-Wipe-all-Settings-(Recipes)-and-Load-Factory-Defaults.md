@@ -10,7 +10,7 @@
 
 5. Download **AllRecipes.json** from [this page](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/wiki/MultiPlug-Recipes)
 6. Navigate to `/extensions/multiplug.ext.recipe.file/sideload/` on the Adaptor
-7 Choose the file, **AllRecipes.json** and Click **Sideload**
+7. Choose the file, **AllRecipes.json** and Click **Sideload**
 
 ![image](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/assets/14904422/b5736fc3-76de-4249-a764-22588c3ab1a0)
 
