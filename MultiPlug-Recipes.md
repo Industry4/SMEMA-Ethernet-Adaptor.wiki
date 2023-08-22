@@ -1,5 +1,7 @@
 Recipes are the configuration of the Extensions, they can be installed as a collection (Recipe) or on their own. You can sideload and download them at any time to save or restore a configuration (Recipe).
 
+* [How to Wipe all Settings (Recipes) and Load Factory Defaults](How-to-Wipe-all-Settings-(Recipes)-and-Load-Factory-Defaults)
+
 ## Clive
 * [AllRecipes.json](https://www.smema-ethernet-adaptor.info/recipes/clive/AllRecipes.json)
 * [MultiPlug.Ext.SMEMA.json](https://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.SMEMA.json)
