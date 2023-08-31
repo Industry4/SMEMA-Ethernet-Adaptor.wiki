@@ -40,6 +40,8 @@ The video details:
 * [WiFi Access Point Proxy Upgrades](https://www.youtube.com/watch?v=NSw_Hc2oFIA)
 
 ## SMEMA Connections
+![SMEMA-Warning-Web](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/assets/14904422/3a8070ae-8aad-45f5-8eb2-8bc2f39cb2bc)
+
 * [SMEMA RJ12 Dongle Wiring Pin Out](SMEMA-RJ12-Dongle-Wiring-Pin-Out)
 
 ## Power Supply
