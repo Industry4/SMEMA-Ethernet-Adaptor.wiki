@@ -15,6 +15,6 @@ _The colour coding is not important and is not an industry standard but is used 
 ### SMEMA Schematic of RJ12 Socket
 ![SMEMA-HAT-Schematic](https://user-images.githubusercontent.com/14904422/226376077-d4a4210e-bfa2-4f13-9718-5e9dedc68b4f.png)
 
-### SMEMA COnnections
+### SMEMA Connections
 ![SMEMA-Warning-Web](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/assets/14904422/3a8070ae-8aad-45f5-8eb2-8bc2f39cb2bc)
 
