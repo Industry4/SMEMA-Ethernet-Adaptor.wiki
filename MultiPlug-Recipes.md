@@ -10,3 +10,7 @@ Recipes are the configuration of the Extensions, they can be installed as a coll
 * [MultiPlug.Ext.SerialPort.json](https://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.SerialPort.json)
 
 _Right click and use Save link as_
+
+#### Optional SMEMA PCB Flip I/O
+Using a USB Relay Controller
+* [MultiPlug.Ext.SerialPort-Board-Flip.json](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/blob/main/docs/recipes/clive/MultiPlug.Ext.SerialPort-Board-Flip.json)
