@@ -28,7 +28,7 @@ The video details:
 2. **Navigate to http://192.168.1.86 using a web browser** See tutorial of [how to set the IP Address via DCHP](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-DCHP-IP-Address) 
 3. **Install and use the Windows Discovery App** - https://windows.multiplug.app/
 4. **Set a Super User Username and Password for MultiPlug** - Don't use sensitive passwords
-5. **Use the [REST API](https://www.youtube.com/watch?v=JvEdnMy_trQ) or [Serial Port](https://www.youtube.com/watch?v=AHeRFZr5alU) to control the Interlock**
+5. **Use the [REST API](https://www.youtube.com/watch?v=JvEdnMy_trQ) or [Serial Port](https://www.youtube.com/watch?v=AHeRFZr5alU) to control the SMEMA Interlock**
 
 ## Videos
 **[SMEMA Ethernet Adaptor YouTube Channel](https://www.youtube.com/@smema-ethernet-adaptor)**
