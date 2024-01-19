@@ -7,7 +7,7 @@ Product details can be found at [Smema-Ethernet-Adaptor.info](https://www.smema-
 The software that runs on this Adaptor has [it's own Wiki page](https://github.com/Industry4/MultiPlug.Ext.SMEMA/wiki).
 
 ## SMEMA Ethernet Adaptor
-* Clive - SMT Single Lane
+* Clive - SMT Single Lane - [Datasheet](https://www.smema-ethernet-adaptor.info/datasheets/SMEMA-Ethernet-Adaptor-Mk3SL85-Datasheet.pdf)
 * George - SMT Dual Lane
 
 Setup is similar to the [SMEMA Hermes Adaptor](https://github.com/Industry4/SMEMA-Hermes-Adaptor/wiki).
