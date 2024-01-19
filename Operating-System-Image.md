@@ -39,32 +39,33 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 
 | Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
-| [smemaethernetadaptor-1-0-4.img.gz](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.4/smemaethernetadaptor-1-0-4.img.gz) | 1.0.4   | 12/07/23 | 1.11GB | 915bc8a27f873fb261f704d8c1f863dacb1d8a079b0f59fae250dc859eb67aeb |
+| [smemaethernetadaptor-1-0-5.img.gz](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.5/smemaethernetadaptor-1-0-5.img.gz) | 1.0.5   | 19/01/24 | 1.28GB | c79adf88b67c4d8cdd22e2e3e144436900cd5dcf5e0890a67bbda33d250ae407 |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](https://github.com/Industry4/SMEMA-Adaptor-Imager/wiki), that was created above.
 
 ## Release Notes
 ### What's on the latest image?
 
-| Version                       | 1.0.1    | 1.0.2      | [1.0.3](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.3) | [1.0.4](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.4) |
-| ----------------------------- | -------- | ---------- | -------- | -------- |
-| Date                          | 17/03/22 | 19/08/22   | 30/11/22 | 12/07/23 |
-| Debian (32 Bit) No Desktop    | Bullseye | 2022-04-04 | 11.5     | 11.7     |
-| MultiPlug ECP                 | 2.2.79   | 2.2.80     | 2.2.81   |          |
-| SMEMAAdaptor.deb              | 1.0.10   | 1.0.11     |          |          |
-| SMEMAHAT.deb                  | 1.0.5    |            |          |          |
-| wiringpi-latest.deb           | 2.52     |            |          |          |
-| adaptorsetup.deb              | 1.0.2    |            |          |          |
-| MultiPlug.Ext.Recipe.File     | 1.0.14   |            |          |          |
-| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |            |          |          |
-| MultiPlug.Ext.RasPi.Config    | 1.0.12   |            |          |          |
-| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.15     | 1.0.16   |          |
-| MultiPlug.Ext.MPLib           | 1.0.5    | 1.0.8      |          | 1.0.9    |
-| MultiPlug.Ext.Nuget           | 1.0.1    | 1.0.4      |          | 1.0.5    |
-| MultiPlug.Ext.SMEMA           | 1.0.12   | 1.0.13     |          | 1.0.15   |
-| MultiPlug.Ext.Network.HTTP    | 1.0.2    | 1.0.3      |          | 1.0.4    |
-| MultiPlug.Ext.Ports           | 1.0.10   | Removed    |          |          |
-| MultiPlug.Ext.SerialPort      |          | 1.0.1      | 1.0.3    | 1.0.4    |
-| MultiPlug.Ext.HostAPd.Config  | 1.0.0    |            |          |          |
+| Version                       | 1.0.1    | 1.0.2      | [1.0.3](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.3) | [1.0.4](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.5) |
+| ----------------------------- | -------- | ---------- | -------- | -------- | -------- |
+| Date                          | 17/03/22 | 19/08/22   | 30/11/22 | 12/07/23 | 19/01/24 |
+| Debian (32 Bit) No Desktop    | Bullseye | 2022-04-04 | 11.5     | 11.7     | 11.8     |
+| MultiPlug ECP                 | 2.2.79   | 2.2.80     | 2.2.81   |          |          |
+| SMEMAAdaptor.deb              | 1.0.10   | 1.0.11     |          |          |          |
+| SMEMAHAT.deb                  | 1.0.5    |            |          |          |          |
+| wiringpi-latest.deb           | 2.52     |            |          |          |          |
+| adaptorsetup.deb              | 1.0.2    |            |          |          |          |
+| MultiPlug.Ext.Recipe.File     | 1.0.14   |            |          |          |          |
+| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |            |          |          |          |
+| MultiPlug.Ext.RasPi.Config    | 1.0.12   |            |          |          | 1.0.15   |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.15     | 1.0.16   |          |          |
+| MultiPlug.Ext.MPLib           | 1.0.5    | 1.0.8      |          | 1.0.9    |          |
+| MultiPlug.Ext.Nuget           | 1.0.1    | 1.0.4      |          | 1.0.5    |          |
+| MultiPlug.Ext.SMEMA           | 1.0.12   | 1.0.13     |          | 1.0.15   | 1.0.17   |
+| MultiPlug.Ext.Network.HTTP    | 1.0.2    | 1.0.3      |          | 1.0.4    |          |
+| MultiPlug.Ext.Ports           | 1.0.10   | Removed    |          |          |          |
+| MultiPlug.Ext.SerialPort      |          | 1.0.1      | 1.0.3    | 1.0.4    | 1.0.6    |
+| MultiPlug.Ext.HostAPd.Config  | 1.0.0    |            |          |          |          |
+| MultiPlug.Ext.4IR.SOS         |          |            |          |          | 1.0.2    |
 
 
