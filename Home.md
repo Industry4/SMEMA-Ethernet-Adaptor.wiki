@@ -38,6 +38,7 @@ The video details:
 * [SMEMA Ethernet Adaptor Software Upgrades](https://www.youtube.com/watch?v=fXNtAv3R1t8)
 * [Spoken IP Address](https://www.youtube.com/watch?v=1KoimUncILk)
 * [WiFi Access Point Proxy Upgrades](https://www.youtube.com/watch?v=NSw_Hc2oFIA)
+* [Serial Port SMEMA Interlock Control](https://www.youtube.com/watch?v=AHeRFZr5alU)
 * [SMEMA Adaptor Family Hardware Maintenance](https://www.youtube.com/watch?v=iKxkLiZsn-4)
 
 ## SMEMA Connections
