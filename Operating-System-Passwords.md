@@ -4,7 +4,7 @@
 
 ## Operating System 'Root' Access
 
-If you require Operating System level access, for example for SSH, the default values are below:
+If you require Operating System level access, for example for **SSH**, the default values are below:
 
 * Username: pi
 
