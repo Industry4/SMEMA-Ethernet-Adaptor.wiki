@@ -14,3 +14,8 @@ _Right click and use Save link as_
 #### Optional SMEMA PCB Flip I/O
 Using a USB Relay Controller
 * [MultiPlug.Ext.SerialPort-Board-Flip.json](https://www.smema-ethernet-adaptor.info/recipes/clive/MultiPlug.Ext.SerialPort-Board-Flip.json)
+
+## George
+* [AllRecipes.json](https://www.smema-ethernet-adaptor.info/recipes/george/AllRecipes.json)
+* [MultiPlug.Ext.SMEMA.json](https://www.smema-ethernet-adaptor.info/recipes/george/MultiPlug.Ext.SMEMA.json)
+* [MultiPlug.Ext.RasPi.GPIO.json](https://www.smema-ethernet-adaptor.info/recipes/george/MultiPlug.Ext.RasPi.GPIO.json)
