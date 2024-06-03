@@ -19,3 +19,5 @@ Using a USB Relay Controller
 * [AllRecipes.json](https://www.smema-ethernet-adaptor.info/recipes/george/AllRecipes.json)
 * [MultiPlug.Ext.SMEMA.json](https://www.smema-ethernet-adaptor.info/recipes/george/MultiPlug.Ext.SMEMA.json)
 * [MultiPlug.Ext.RasPi.GPIO.json](https://www.smema-ethernet-adaptor.info/recipes/george/MultiPlug.Ext.RasPi.GPIO.json)
+
+_Right click and use Save link as_
