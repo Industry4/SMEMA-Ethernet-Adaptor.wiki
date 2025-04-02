@@ -122,3 +122,10 @@ If you want to create your own image, or install MultiPlug on a different comput
 
 * [For Microsoft Windows](https://github.com/British-Systems/MultiPlug/releases/latest/download/MultiPlug-2.2-install.exe)
 * [For Linux](https://apt.multiplug.app/)
+
+### More Support
+We are always happy to support your installation and provide ongoing support. Do you have a software improvement suggestion? You can contact us on the following email:
+
+![image](https://github.com/user-attachments/assets/eeb7cef2-a0ac-4b15-8470-67262fd3f42b)
+
+
