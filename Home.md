@@ -106,6 +106,10 @@ You can also download here and sideload the following Extensions
 | [MultiPlug.Ext.SerialPort](https://www.nuget.org/packages/MultiPlug.Ext.SerialPort/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) |
 | [MultiPlug.Ext.Network.HTTP](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.HTTP/) |
 
+#### Are my Extensions up to date?
+[updates.multiplug.app](https://updates.multiplug.app/) allows you to upload your Recipe File and it will tell you which MultiPlug Extensions have new versions available to download. These can then be sideloaded in the normal way using **/settings/update/**.
+* Recipe files can be downloaded from **/extensions/multiplug.ext.recipe.file/**
+
 ### Productivity Apps
 MultiPlug Network discovery Apps:
 
