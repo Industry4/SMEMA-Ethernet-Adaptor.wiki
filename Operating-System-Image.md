@@ -39,7 +39,7 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 
 | Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
-| [smemaethernetadaptor-1-0-5.img.gz](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.5/smemaethernetadaptor-1-0-5.img.gz) | 1.0.5   | 19/01/24 | 1.28GB | c79adf88b67c4d8cdd22e2e3e144436900cd5dcf5e0890a67bbda33d250ae407 |
+| [smemaethernetadaptor-1-0-6.img.gz](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.6/smemaethernetadaptor-1-0-6.img.gz) | 1.0.6   | 10/04/25 | 752MB | 4ea8f7e987c8a819ef40dfac1d045023472d13cee2212b1fd6f4a9ecb6d75b8d |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](https://github.com/Industry4/SMEMA-Adaptor-Imager/wiki), that was created above.
 
@@ -55,17 +55,17 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 | SMEMAHAT.deb                  | 1.0.5    |            |          |          |          |          |
 | wiringpi-latest.deb           | 2.52     |            |          |          |          |          |
 | adaptorsetup.deb              | 1.0.2    |            |          |          |          |          |
-| MultiPlug.Ext.Recipe.File     | 1.0.14   |            |          |          |          |          |
-| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |            |          |          |          |          |
-| MultiPlug.Ext.RasPi.Config    | 1.0.12   |            |          |          | 1.0.15   |          |
-| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.15     | 1.0.16   |          |          |          |
+| MultiPlug.Ext.Recipe.File     | 1.0.14   |            |          |          |          | 1.0.16   |
+| MultiPlug.Ext.Thm.Default2016 | 1.0.27   |            |          |          |          | 1.0.30   |
+| MultiPlug.Ext.RasPi.Config    | 1.0.12   |            |          |          | 1.0.15   | 1.0.19   |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.15     | 1.0.16   |          |          | 1.0.17.1 |
 | MultiPlug.Ext.MPLib           | 1.0.5    | 1.0.8      |          | 1.0.9    |          |          |
-| MultiPlug.Ext.Nuget           | 1.0.1    | 1.0.4      |          | 1.0.5    |          |          |
-| MultiPlug.Ext.SMEMA           | 1.0.12   | 1.0.13     |          | 1.0.15   | 1.0.17   |          |
+| MultiPlug.Ext.Nuget           | 1.0.1    | 1.0.4      |          | 1.0.5    |          | 1.0.6    |
+| MultiPlug.Ext.SMEMA           | 1.0.12   | 1.0.13     |          | 1.0.15   | 1.0.17   | 1.0.19   |
 | MultiPlug.Ext.Network.HTTP    | 1.0.2    | 1.0.3      |          | 1.0.4    |          |          |
 | MultiPlug.Ext.Ports           | 1.0.10   | Removed    |          |          |          |          |
-| MultiPlug.Ext.SerialPort      |          | 1.0.1      | 1.0.3    | 1.0.4    | 1.0.6    |          |
+| MultiPlug.Ext.SerialPort      |          | 1.0.1      | 1.0.3    | 1.0.4    | 1.0.6    | 1.0.7    |
 | MultiPlug.Ext.HostAPd.Config  | 1.0.0    |            |          |          |          |          |
-| MultiPlug.Ext.4IR.SOS         |          |            |          |          | 1.0.2    |          |
+| MultiPlug.Ext.4IR.SOS         |          |            |          |          | 1.0.2    | 1.0.3    |
 
 
