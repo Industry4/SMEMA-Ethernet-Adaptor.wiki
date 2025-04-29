@@ -11,7 +11,7 @@
 
 ![image](https://github.com/user-attachments/assets/f3291094-a92f-4de2-8593-0fdbc5a2b4ee)
 * Choose file **Recipe.json**
-* Click Sideload
+* Click **Sideload**
 
 ![image](https://github.com/user-attachments/assets/d64c952c-8094-4911-b568-aa6552f8d24b)
 * Navigate to `/extensions/multiplug.ext.recipe.file/`
