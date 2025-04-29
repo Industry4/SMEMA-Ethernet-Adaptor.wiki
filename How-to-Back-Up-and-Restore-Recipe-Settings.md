@@ -7,6 +7,7 @@
 * Save the `Recipe.json` file in a safe place.
 
 ### Restoring
+* (You may want to [wipe all existing settings](How-to-Wipe-all-Settings-(Recipes)-and-Load-Factory-Defaults) before you apply new ones)
 * Navigate to `/extensions/multiplug.ext.recipe.file/sideload/`
 
 ![image](https://github.com/user-attachments/assets/f3291094-a92f-4de2-8593-0fdbc5a2b4ee)
