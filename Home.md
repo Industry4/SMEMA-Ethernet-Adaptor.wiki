@@ -50,6 +50,7 @@ The video details:
 * [Upgrading to MultPlug 2.2.82](https://www.youtube.com/watch?v=n3Sr2vnmQS8)
 
 ## How Tos
+* [How to Back Up and Restore Recipe Settings](How-to-Back-Up-and-Restore-Recipe-Settings)
 * [How to Wipe all Settings (Recipes) and Load Factory Defaults](How-to-Wipe-all-Settings-(Recipes)-and-Load-Factory-Defaults)
 * [How to set the IP Address via DCHP](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-DCHP-IP-Address)
 * [How to set a Static IP Address](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-Static-IP-Address)
