@@ -47,6 +47,7 @@ The video details:
 * [Upgrading to MultPlug 2.2.82](https://www.youtube.com/watch?v=n3Sr2vnmQS8)
 
 ## How Tos
+* [How to Wipe all Settings (Recipes) and Load Factory Defaults](How-to-Wipe-all-Settings-(Recipes)-and-Load-Factory-Defaults)
 * [How to Update MultiPlug](How-to-Update-MultiPlug)
 
 ## SMEMA Connections
