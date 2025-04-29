@@ -4,5 +4,6 @@
 * **[Newsletter and Software Updates](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/wiki#newsletter-and-software-update-notifications)**
 * **[Quick Start](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/wiki#quick-start)**
 * **[Videos](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/wiki#videos)**
+* **[How Tos](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/wiki#how-tos)**
 * **[Factory Recipes (Settings)](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/wiki#recipes)**
 * **[Software Downloads](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/wiki#downloads)**
