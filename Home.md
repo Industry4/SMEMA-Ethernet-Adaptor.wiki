@@ -40,6 +40,8 @@ The video details:
 * [Spoken IP Address](https://www.youtube.com/watch?v=1KoimUncILk)
 * [WiFi Access Point Proxy Upgrades](https://www.youtube.com/watch?v=NSw_Hc2oFIA)
 * [Serial Port SMEMA Interlock Control](https://www.youtube.com/watch?v=AHeRFZr5alU)
+* [Start of Line SMEMA Interlocking](https://www.youtube.com/watch?v=4-vJ8C-T_Q8)
+* [SMEMA PCB Flip I/O](https://www.youtube.com/watch?v=DRmjEXELViM)
 * [Programmable Events for Signal Towers](https://www.youtube.com/watch?v=-9VZjnuHE1k)
 
 **[SMEMA Adaptor Family YouTube Channel](https://www.youtube.com/@smema-adaptor-family)**
