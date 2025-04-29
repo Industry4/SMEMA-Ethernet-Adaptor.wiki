@@ -49,6 +49,7 @@ The video details:
 ## How Tos
 * [How to Wipe all Settings (Recipes) and Load Factory Defaults](How-to-Wipe-all-Settings-(Recipes)-and-Load-Factory-Defaults)
 * [How to set the IP Address via DCHP](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-DCHP-IP-Address)
+* [How to set a Static IP Address](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-Static-IP-Address)
 * [How to Update MultiPlug](How-to-Update-MultiPlug)
 
 ## SMEMA Connections
