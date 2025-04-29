@@ -25,7 +25,7 @@ These instructions are also available as [Video](https://www.youtube.com/watch?v
 
 ![image](https://github.com/user-attachments/assets/8deac0be-7aa2-4255-b113-bd64086c607a)
 
-* After reboot check the version have been updated
+* After reboot check the versions have been updated
 * Navigate to **/settings/**
 
 ![image](https://github.com/user-attachments/assets/3994ddd6-87ad-4fa7-acf3-dd21ebbffa9e)
