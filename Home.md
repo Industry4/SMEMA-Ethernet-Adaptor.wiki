@@ -116,6 +116,10 @@ You can also download here and sideload the following Extensions
 | [MultiPlug.Ext.RasPi.Config](https://www.nuget.org/packages/MultiPlug.Ext.RasPi.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.RasPi.Config/) |
 | [MultiPlug.Ext.SerialPort](https://www.nuget.org/packages/MultiPlug.Ext.SerialPort/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.SerialPort/) |
 | [MultiPlug.Ext.Network.HTTP](https://www.nuget.org/packages/MultiPlug.Ext.Network.HTTP/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Network.HTTP/) |
+| [MultiPlug.Ext.Recipe.File](https://www.nuget.org/packages/MultiPlug.Ext.Recipe.File/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Recipe.File/) |
+| [MultiPlug.Ext.Nuget](https://www.nuget.org/packages/MultiPlug.Ext.Nuget/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.Nuget/) |
+| [MultiPlug.Ext.HostAPd.Config](https://www.nuget.org/packages/MultiPlug.Ext.HostAPd.Config/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.HostAPd.Config/) |
+| [MultiPlug.Ext.4IR.SOS](https://www.nuget.org/packages/MultiPlug.Ext.4IR.SOS/) | [Download](https://www.nuget.org/api/v2/package/MultiPlug.Ext.4IR.SOS/) |
 
 #### Are my Extensions up to date?
 [updates.multiplug.app](https://updates.multiplug.app/) allows you to upload your Recipe File and it will tell you which MultiPlug Extensions have new versions available to download. These can then be sideloaded in the normal way using **/settings/update/**.
