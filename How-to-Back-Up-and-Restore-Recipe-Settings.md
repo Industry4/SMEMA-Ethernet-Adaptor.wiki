@@ -1,6 +1,6 @@
 ### Backing Up
 * Navigate to `/extensions/multiplug.ext.recipe.file/`
-* Click Download Recipe
+* Click **Download Recipe**
 
 ![image](https://github.com/user-attachments/assets/18db076b-336f-45f0-8117-3e7c376a935a)
 
