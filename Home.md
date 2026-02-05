@@ -57,6 +57,11 @@ The video details:
 * [How to set a Static IP Address](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config/wiki/How-to-Set-a-Static-IP-Address)
 * [How to Update MultiPlug](How-to-Update-MultiPlug)
 
+## Fine Details
+* [Operating System Passwords](Operating-System-Passwords)
+* [Network Hostname and WiFi SSID Defaults](Network-Hostname-and-WiFi-SSID-Defaults)
+* [IP Address Defaults](IP-Address-Defaults)
+
 ## SMEMA Connections
 ![SMEMA-Warning-Web](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/assets/14904422/3a8070ae-8aad-45f5-8eb2-8bc2f39cb2bc)
 
