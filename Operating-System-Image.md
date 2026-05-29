@@ -39,7 +39,7 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 
 | Download                                                                                                              | Version | Date | Size  | SHA256 File Hash |
 | --------------------------------------------------------------------------------------------------------------------- | ------- | ---- | ----- | ----------------------------------------------------------------------------- |
-| [smemaethernetadaptor-1-0-7.img.gz](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.7/smemaethernetadaptor-1-0-7.img.gz) | 1.0.7   | 19/05/25 | 739MB | 99e92ba18ce3663e712384d91f0bd45578e81dae3929f10cd04741364a15bf64 |
+| [smemaethernetadaptor-1-0-7.img.gz](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/download/1.0.7/smemaethernetadaptor-1-0-7.img.gz) | 1.0.7   | 29/05/25 | 738MB | c7d8df5ce4fde436fce409bff303dbd1741c296cc6434af6b050b5c7fe07899d |
 
 * Place this file in the `image` folder of the `Boot` drive of the [USB Memory Stick Imager](https://github.com/Industry4/SMEMA-Adaptor-Imager/wiki), that was created above.
 
@@ -48,18 +48,18 @@ The Latest SMEMA Ethernet Adaptor Operating System is available to download belo
 
 | Version                       | 1.0.1    | 1.0.2      | [1.0.3](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.3) | [1.0.4](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.4) | [1.0.5](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.5) | [1.0.6](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.6) | [1.0.7](https://github.com/Industry4/SMEMA-Ethernet-Adaptor/releases/tag/1.0.7) |
 | ----------------------------- | -------- | ---------- | -------- | -------- | -------- | -------- | -------- | 
-| Date                          | 17/03/22 | 19/08/22   | 30/11/22 | 12/07/23 | 19/01/24 | 10/04/25 | 19/05/26 |
+| Date                          | 17/03/22 | 19/08/22   | 30/11/22 | 12/07/23 | 19/01/24 | 10/04/25 | 29/05/26 |
 | Debian (32 Bit) No Desktop    | Bullseye | 2022-04-04 | 11.5     | 11.7     | 11.8     | 11.11    |          |
 | EERPOM Bootloader             |          |            |          |          |          |          | 06/02/26 |
 | MultiPlug ECP                 | 2.2.79   | 2.2.80     | 2.2.81   |          |          | 2.2.82   | 2.2.82.2 |
 | SMEMAAdaptor.deb              | 1.0.10   | 1.0.11     |          |          |          |          |          |
 | SMEMAHAT.deb                  | 1.0.5    |            |          |          |          |          |          |
-| wiringpi-latest.deb           | 2.52     |            |          |          |          |          | 3.18     |
+| wiringpi-latest.deb           | 2.52     |            |          |          |          |          | 3.181    |
 | adaptorsetup.deb              | 1.0.2    |            |          |          |          |          |          |
 | MultiPlug.Ext.Recipe.File     | 1.0.14   |            |          |          |          | 1.0.16   |          |
 | MultiPlug.Ext.Thm.Default2016 | 1.0.27   |            |          |          |          | 1.0.30   |          |
 | MultiPlug.Ext.RasPi.Config    | 1.0.12   |            |          |          | 1.0.15   | 1.0.19   |          |
-| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.15     | 1.0.16   |          |          | 1.0.17.1 | 1.0.19   |
+| MultiPlug.Ext.RasPi.GPIO      | 1.0.14   | 1.0.15     | 1.0.16   |          |          | 1.0.17.1 | 1.0.20   |
 | MultiPlug.Ext.MPLib           | 1.0.5    | 1.0.8      |          | 1.0.9    |          |          |          |
 | MultiPlug.Ext.Nuget           | 1.0.1    | 1.0.4      |          | 1.0.5    |          | 1.0.6    | 1.0.7    |
 | MultiPlug.Ext.SMEMA           | 1.0.12   | 1.0.13     |          | 1.0.15   | 1.0.17   | 1.0.19   |          |
